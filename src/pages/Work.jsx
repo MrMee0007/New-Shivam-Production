@@ -6,6 +6,7 @@ import CameraFilmStrip from "../components/CameraFilmStrip";
 import MasonryGallery  from "../components/MasonryGallery";
 import ParallaxBanner  from "../components/ParallaxBanner";
 import VenueGallery    from "../components/VenueGallery";
+import PreMarriageShowcase from "../components/PreMarriageShowcase";
 
 function Reveal({ children, className = "", delay = 0 }) {
   const ref = useRef(null);
@@ -568,6 +569,22 @@ const WORKS = [
   { id: 119, category: "Candid", title: "Heart to Heart", subtitle: "Intimate Couple", desc: "Intimate couple photography at its finest.", img: CLD("v1795643193/4.jpg"), tag: "Heart" },
   { id: 120, category: "Candid", title: "Love Story", subtitle: "Couple Cinema", desc: "Every couple has a love story worth capturing.", img: CLD("v1795643193/6.jpg"), tag: "Love Story" },
   { id: 121, category: "Candid", title: "Forever Together", subtitle: "Couple Portrait", desc: "Forever together — a promise in timeless photography.", img: CLD("v1795643193/7.jpg"), tag: "Forever" },
+  { id: 122, category: "Bride Portrait", title: "Bride Portrait 01", subtitle: "Bridal Portrait Session", desc: "A graceful bridal portrait capturing a timeless moment.", img: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM_1.jpg"), tag: "Bride Portrait" },
+  { id: 123, category: "Bride Portrait", title: "Bride Portrait 02", subtitle: "Bridal Portrait Session", desc: "An elegant bridal portrait filled with warmth and poise.", img: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.18_PM_1.jpg"), tag: "Bride Portrait" },
+  { id: 124, category: "Bride Portrait", title: "Bride Portrait 03", subtitle: "Bridal Portrait Session", desc: "A radiant bridal moment captured in a portrait.", img: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.18_PM.jpg"), tag: "Bride Portrait" },
+  { id: 125, category: "Bride Portrait", title: "Bride Portrait 04", subtitle: "Bridal Portrait Session", desc: "A timeless portrait celebrating bridal elegance.", img: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.20_PM_1.jpg"), tag: "Bride Portrait" },
+  { id: 126, category: "Bride Portrait", title: "Bride Portrait 05", subtitle: "Bridal Portrait Session", desc: "A poised bridal portrait with an intimate feel.", img: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM_2.jpg"), tag: "Bride Portrait" },
+  { id: 127, category: "Bride Portrait", title: "Bride Portrait 06", subtitle: "Bridal Portrait Session", desc: "A beautiful bridal moment preserved in a portrait.", img: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM.jpg"), tag: "Bride Portrait" },
+  { id: 128, category: "Bride Portrait", title: "Bride Portrait 07", subtitle: "Bridal Portrait Session", desc: "A graceful portrait of bridal beauty and tradition.", img: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.21_PM.jpg"), tag: "Bride Portrait" },
+  { id: 129, category: "Bride Portrait", title: "Bride Portrait 08", subtitle: "Bridal Portrait Session", desc: "A radiant moment from a bridal portrait session.", img: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.20_PM.jpg"), tag: "Bride Portrait" },
+  { id: 130, category: "Bride Portrait", title: "Bride Portrait 09", subtitle: "Bridal Portrait Session", desc: "A striking portrait showcasing timeless bridal style.", img: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.21_PM_1.jpg"), tag: "Bride Portrait" },
+  { id: 131, category: "Bride Portrait", title: "Bride Portrait 10", subtitle: "Bridal Portrait Session", desc: "A serene bridal portrait capturing a special moment.", img: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.22_PM_2.jpg"), tag: "Bride Portrait" },
+  { id: 132, category: "Bride Portrait", title: "Bride Portrait 11", subtitle: "Bridal Portrait Session", desc: "A refined portrait celebrating bridal grace.", img: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.20_PM_2.jpg"), tag: "Bride Portrait" },
+  { id: 133, category: "Bride Portrait", title: "Bride Portrait 12", subtitle: "Bridal Portrait Session", desc: "A warm and elegant moment from a bridal session.", img: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.22_PM.jpg"), tag: "Bride Portrait" },
+  { id: 134, category: "Bride Portrait", title: "Bride Portrait 13", subtitle: "Bridal Portrait Session", desc: "A captivating portrait full of bridal charm.", img: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.22_PM_1.jpg"), tag: "Bride Portrait" },
+  { id: 135, category: "Bride Portrait", title: "Bride Portrait 14", subtitle: "Bridal Portrait Session", desc: "A timeless bridal portrait with graceful details.", img: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM_1.jpg"), tag: "Bride Portrait" },
+  { id: 136, category: "Bride Portrait", title: "Bride Portrait 15", subtitle: "Bridal Portrait Session", desc: "A joyful bridal moment captured with elegance.", img: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM.jpg"), tag: "Bride Portrait" },
+  { id: 137, category: "Bride Portrait", title: "Bride Portrait 16", subtitle: "Bridal Portrait Session", desc: "A graceful finish to this collection of bridal portraits.", img: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM_2.jpg"), tag: "Bride Portrait" },
 
 ];
 
@@ -671,7 +688,7 @@ export default function Work() {
               style={{ fontFamily: "Inter, sans-serif" }}
             >
               {cat}
-              {cat === "Bride Portrait" && " (23)"}
+              {cat === "Bride Portrait" && ` (${WORKS.filter((work) => work.category === cat).length})`}
               {cat === "Maternity" && " (12)"}
             </button>
           ))}
@@ -732,6 +749,8 @@ export default function Work() {
           </AnimatePresence>
         </div>
       </section>
+
+      <PreMarriageShowcase />
 
       {/* ── Lightbox Modal ── */}
       <AnimatePresence>

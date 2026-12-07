@@ -84,7 +84,7 @@ const ADDONS = [
 const BOTTOM = [
   { icon: Star,   label: "PREMIUM QUALITY",   desc: "Cinematic excellence, always"     },
   { icon: Clock,  label: "ON-TIME DELIVERY",  desc: "Delivered when promised"          },
-  { icon: Shield, label: "TRUSTED STUDIO",    desc: "12+ years of trusted memories"   },
+  { icon: Shield, label: "TRUSTED STUDIO",    desc: "20+ years of trusted memories"   },
 ];
 
 export default function PricingSection() {

@@ -1,12 +1,11 @@
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { motion, useInView } from "framer-motion";
-import { ArrowRight, ArrowDown, Play, Camera, Radio, Mic, Film } from "lucide-react";
+import { ArrowRight, Camera, Radio, Mic, Film } from "lucide-react";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
-import creatorPhoto from "../assets/content.jpeg";
 
 /* ── New visual components ── */
 import CameraFilmStrip    from "../components/CameraFilmStrip";
@@ -58,20 +57,29 @@ const TESTIMONIALS = [
 
 /* ── Stats ── */
 const STATS = [
-  { num: "500+",  label: "Events Covered" },
-  { num: "12+",   label: "Years of Experience" },
+  { num: "800+",  label: "Events Covered" },
+  { num: "20+",   label: "Years of Experience" },
   { num: "98%",   label: "Client Satisfaction" },
-  { num: "1200+", label: "Hours of Footage" },
+  { num: "1800+", label: "Hours of Footage" },
 ];
 
 /* ── Featured Work ── */
-const CLD = (file, w = 900) =>
-  `https://res.cloudinary.com/wqhpwm9y/image/upload/w_${w},q_auto,f_auto/${file}`;
-
-const WORKS = [
-  { category: "Wedding Film",    title: "Priya & Rohan",          location: "Leela Palace, Mathura",       img: CLD("v1794158518/2B4A4671.jpg") },
-  { category: "Live Broadcast",  title: "Events in Every Frame",  location: "Corporate & Live Events",     img: CLD("v1794162627/6M4A7164.jpg") },
-  { category: "Creator Films",   title: "Stories on Camera",      location: "Studio & Brand Productions",   img: creatorPhoto },
+const FEATURED_VIDEOS = [
+  {
+    category: "Event Promotional Clips",
+    title: "Spandan 2024",
+    src: "https://res.cloudinary.com/qcz4jg2s/video/upload/v1796660101/JD-549_Spandan_2024_Admin.mp4",
+  },
+  {
+    category: "Event Promotional Clips",
+    title: "Dandia Night",
+    src: "https://res.cloudinary.com/qcz4jg2s/video/upload/v1796660078/JD-612_Dandia_Night_Video_Admin.mp4",
+  },
+  {
+    category: "Marriage Clips",
+    title: "Wedding Film 1",
+    src: "https://res.cloudinary.com/qcz4jg2s/video/upload/v1796660060/IMG_1558.mp4",
+  },
 ];
 
 export default function Home() {
@@ -167,18 +175,6 @@ export default function Home() {
           </motion.div>
         </div>
 
-        {/* Scroll hint */}
-        <motion.div
-          initial={{ opacity: 0 }} animate={{ opacity: 1 }}
-          transition={{ delay: 1.2, duration: 0.8 }}
-          className="absolute bottom-10 flex flex-col items-center gap-2"
-          style={{ zIndex: 10 }}
-        >
-          <span className="text-[9px] uppercase tracking-[0.35em] text-[#F5F0E8]/30" style={{ fontFamily: "Inter, sans-serif" }}>Scroll</span>
-          <motion.div animate={{ y: [0, 6, 0] }} transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}>
-            <ArrowDown size={14} className="text-[#F5F0E8]/30" />
-          </motion.div>
-        </motion.div>
       </section>
 
       {/* ═══════════ CAMERA FILM STRIP — 35mm style ═══════════ */}
@@ -310,30 +306,20 @@ export default function Home() {
           </Reveal>
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {WORKS.map((work, i) => (
+            {FEATURED_VIDEOS.map((work, i) => (
               <Reveal key={work.title} delay={i * 0.1}>
-                <article className="group relative overflow-hidden rounded-lg">
-                  <div className="relative h-72 overflow-hidden">
-                    <img src={work.img} alt={work.title} loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/90 via-[#111111]/20 to-transparent" />
-                    <div className="absolute inset-0 flex items-center justify-center opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                      <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[#F5F0E8]/30 bg-[#F5F0E8]/10 backdrop-blur-sm">
-                        <Play size={18} className="ml-0.5 text-[#F5F0E8]" fill="#F5F0E8" />
-                      </div>
-                    </div>
-                  </div>
-                  <div className="p-5 bg-[#111111] border border-t-0 border-[#F5F0E8]/[0.06] rounded-b-lg">
+                <article className="overflow-hidden rounded-lg border border-[#F5F0E8]/[0.06] bg-[#111111]">
+                  <video className="aspect-video w-full bg-black" controls preload="metadata" aria-label={work.title}>
+                    <source src={work.src} type="video/mp4" />
+                    Your browser does not support video playback.
+                  </video>
+                  <div className="p-5">
                     <p className="mb-1 text-[9px] uppercase tracking-[0.28em] text-[#D4AF6A]" style={{ fontFamily: "Inter, sans-serif" }}>
                       {work.category}
                     </p>
                     <h3 className="text-xl font-semibold text-[#F5F0E8]" style={{ fontFamily: "Inter, sans-serif" }}>
                       {work.title}
                     </h3>
-                    <p className="mt-1 text-xs text-[#F5F0E8]/35" style={{ fontFamily: "Inter, sans-serif" }}>
-                      {work.location}
-                    </p>
                   </div>
                 </article>
               </Reveal>

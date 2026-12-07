@@ -8,10 +8,10 @@ const BRANDS = [
 ];
 
 const STATS = [
-  { target: 500,  suffix: "+",  label: "Events Covered"    },
-  { target: 12,   suffix: "+",  label: "Years Experience"  },
+  { target: 800,  suffix: "+",  label: "Events Covered"    },
+  { target: 20,   suffix: "+",  label: "Years Experience"  },
   { target: 98,   suffix: "%",  label: "Client Satisfaction" },
-  { target: 1200, suffix: "+",  label: "Hours of Footage"  },
+  { target: 1800, suffix: "+",  label: "Hours of Footage"  },
 ];
 
 /* ─── Animated counter ───────────────────────────── */

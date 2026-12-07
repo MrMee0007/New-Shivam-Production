@@ -240,7 +240,7 @@ export default function OurJourney() {
             color: "rgba(245,240,232,0.42)", maxWidth: "520px", margin: "0 auto",
           }}
         >
-          From TV studio floors to wedding mandaps — a decade of craft, growth,
+          From TV studio floors to wedding mandaps — two decades of craft, growth,
           and an unshakeable belief that every story deserves to be told beautifully.
         </motion.p>
       </div>
@@ -269,9 +269,9 @@ export default function OurJourney() {
           gap: "1px", border: "1px solid rgba(245,240,232,0.07)",
         }}>
           {[
-            { num: "12+", label: "Years in the Industry" },
+            { num: "20+", label: "Years in the Industry" },
             { num: "5",   label: "Domains Mastered" },
-            { num: "500+", label: "Productions Delivered" },
+            { num: "800+", label: "Productions Delivered" },
           ].map((stat) => (
             <div key={stat.label} style={{
               padding: "32px 24px", textAlign: "center",

@@ -12,9 +12,9 @@ import {
 } from "lucide-react";
 
 const STATS = [
-  { num: "500+", label: "Events Covered" },
-  { num: "1200+", label: "Hours of Footage" },
-  { num: "12+", label: "Years Experience" },
+  { num: "800+", label: "Events Covered" },
+  { num: "1800+", label: "Hours of Footage" },
+  { num: "20+", label: "Years Experience" },
   { num: "98%", label: "Client Satisfaction" },
 ];
 
@@ -23,7 +23,7 @@ const TEAM = [
     name: "Yug Gupta",
     role: "Founder & Creative Director",
     img: "https://res.cloudinary.com/h8jkoa7d/image/upload/v1791297372/Screenshot_2026-10-06_195554.png",
-    bio: "Yug Gupta is the Founder of New Shivam Production House and a passionate cinematographer with over 12 years of experience. He specialises in cinematic wedding films, live event broadcasting, and brand commercials — transforming real-life moments into timeless visual stories.",
+    bio: "Yug Gupta is the Founder of New Shivam Production House and a passionate cinematographer with over 20 years of experience. He specialises in cinematic wedding films, live event broadcasting, and brand commercials — transforming real-life moments into timeless visual stories.",
     quote:
       "Every frame has a purpose. Every story deserves to be unforgettable.",
   },
@@ -80,7 +80,7 @@ const TIMELINE = [
   },
   {
     year: "Present",
-    title: "500+ events. Still counting.",
+    title: "800+ events. Still counting.",
     desc: "New Shivam Production House continues to grow as a full-service production studio — trusted by families, brands, and broadcasters across India for work that lasts.",
   },
 ];

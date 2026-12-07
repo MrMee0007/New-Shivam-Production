@@ -107,7 +107,7 @@ const SERVICES = [
     ],
     closer: {
       heading: "Why New Shivam for Weddings?",
-      body: "With over 500 weddings captured across 12+ years, we know how to anticipate the moments that matter most. Our team blends into your celebration invisibly — only surfacing to capture the extraordinary.",
+      body: "With over 800 events captured across 20+ years, we know how to anticipate the moments that matter most. Our team blends into your celebration invisibly — only surfacing to capture the extraordinary.",
     },
   },
   {
@@ -635,8 +635,8 @@ export default function ServicesPage() {
               className="grid grid-cols-2 gap-3 sm:grid-cols-4 md:gap-2"
             >
               {[
-                ["500+", "Events"],
-                ["12+", "Years"],
+                ["800+", "Events"],
+                ["20+", "Years"],
                 ["98%", "Satisfaction"],
                 ["4.9/5", "Rating"],
               ].map(([num, label]) => (

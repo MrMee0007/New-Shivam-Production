@@ -22,6 +22,22 @@ const PORTRAITS = [
   { src: CLD("v1795497813/081A0141.jpg", 1100), label: "Joyful Connections", orient: "landscape" },
   { src: CLD("v1795497807/6M4A8185.jpg", 900), label: "Classic Beauty", orient: "portrait" },
   { src: CLD("v1795497812/2B4A4734.jpg", 1100), label: "Heritage Wedding", orient: "landscape" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM_1.jpg", 900), label: "Bride Portrait 01", orient: "portrait" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.18_PM_1.jpg", 900), label: "Bride Portrait 02", orient: "portrait" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.18_PM.jpg", 900), label: "Bride Portrait 03", orient: "portrait" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.20_PM_1.jpg", 900), label: "Bride Portrait 04", orient: "portrait" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM_2.jpg", 900), label: "Bride Portrait 05", orient: "portrait" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM.jpg", 900), label: "Bride Portrait 06", orient: "portrait" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.21_PM.jpg", 900), label: "Bride Portrait 07", orient: "portrait" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.20_PM.jpg", 900), label: "Bride Portrait 08", orient: "portrait" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.21_PM_1.jpg", 900), label: "Bride Portrait 09", orient: "portrait" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.22_PM_2.jpg", 900), label: "Bride Portrait 10", orient: "portrait" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.20_PM_2.jpg", 900), label: "Bride Portrait 11", orient: "portrait" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.22_PM.jpg", 900), label: "Bride Portrait 12", orient: "portrait" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.22_PM_1.jpg", 900), label: "Bride Portrait 13", orient: "portrait" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM_1.jpg", 900), label: "Bride Portrait 14", orient: "portrait" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM.jpg", 900), label: "Bride Portrait 15", orient: "portrait" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM_2.jpg", 900), label: "Bride Portrait 16", orient: "portrait" },
 ];
 
 function Card({ img, index, inView }) {

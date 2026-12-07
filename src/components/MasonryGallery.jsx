@@ -35,6 +35,22 @@ const IMAGES = [
   { src: CLD("v1795497807/6M4A8185.jpg"), h: "h-96", alt: "Classic beauty" },
   { src: CLD("v1795506000/2B4A4976.jpg"), h: "h-60", alt: "Family delight" },
   { src: CLD("v1795505058/081A5273.jpg"), h: "h-56", alt: "Venue ambiance" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM_1.jpg"), h: "h-80", alt: "Bride portrait 01" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.18_PM_1.jpg"), h: "h-96", alt: "Bride portrait 02" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.18_PM.jpg"), h: "h-72", alt: "Bride portrait 03" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.20_PM_1.jpg"), h: "h-80", alt: "Bride portrait 04" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM_2.jpg"), h: "h-96", alt: "Bride portrait 05" },
+  { src: CLD("v1796244146/WhatsApp_Image_2026-11-30_at_9.57.19_PM.jpg"), h: "h-72", alt: "Bride portrait 06" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.21_PM.jpg"), h: "h-80", alt: "Bride portrait 07" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.20_PM.jpg"), h: "h-96", alt: "Bride portrait 08" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.21_PM_1.jpg"), h: "h-72", alt: "Bride portrait 09" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.22_PM_2.jpg"), h: "h-80", alt: "Bride portrait 10" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.20_PM_2.jpg"), h: "h-96", alt: "Bride portrait 11" },
+  { src: CLD("v1796244147/WhatsApp_Image_2026-11-30_at_9.57.22_PM.jpg"), h: "h-72", alt: "Bride portrait 12" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.22_PM_1.jpg"), h: "h-80", alt: "Bride portrait 13" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM_1.jpg"), h: "h-96", alt: "Bride portrait 14" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM.jpg"), h: "h-72", alt: "Bride portrait 15" },
+  { src: CLD("v1796244148/WhatsApp_Image_2026-11-30_at_9.57.23_PM_2.jpg"), h: "h-80", alt: "Bride portrait 16" },
 ];
 
 // Split images into 3 columns

@@ -38,8 +38,8 @@ const SERVICES = [
 ];
 
 const STATS = [
-  { num: "500+", label: "Events Filmed"     },
-  { num: "12+",  label: "Years in Industry" },
+  { num: "800+", label: "Events Filmed"     },
+  { num: "20+",  label: "Years in Industry" },
   { num: "98%",  label: "Client Retention"  },
   { num: "4.9/5",label: "Client Rating"     },
 ];
